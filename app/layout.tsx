@@ -4,6 +4,7 @@ import "./globals.css";
 import { ThemeProvider } from "@icco/react-common/ThemeProvider";
 import ThemeToggle from "@icco/react-common/ThemeToggle";
 import Link from "next/link";
+import { headers } from "next/headers";
 import { Roboto, Roboto_Mono } from "next/font/google";
 
 import SearchBar from "@/components/SearchBar";
@@ -37,11 +38,12 @@ export const viewport: Viewport = {
   initialScale: 1,
 };
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
+  const nonce = (await headers()).get("x-nonce") ?? undefined;
   return (
     <html
       lang="en"
@@ -49,7 +51,7 @@ export default function RootLayout({
       suppressHydrationWarning
     >
       <body className="min-h-screen bg-base-100 text-base-content antialiased">
-        <ThemeProvider>
+        <ThemeProvider nonce={nonce}>
           <nav className="sticky top-0 z-30 flex items-center gap-4 border-b border-base-300 bg-base-100/90 px-6 py-3 backdrop-blur">
             <Link
               href="/"
