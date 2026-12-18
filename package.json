@@ -18,21 +18,21 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@icco/react-common": "^2026.11203.1",
+    "@icco/react-common": "^2026.11207.1",
     "@opentelemetry/api": "~1.10.0",
     "@vercel/otel": "^2.3.0",
     "daisyui": "^5.8.3",
-    "next": "^16.5.0",
+    "next": "^16.5.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
     "@eslint/compat": "^2.1.1",
     "@tailwindcss/postcss": "^4.3.5",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "@types/react": "^19.3.3",
     "eslint": "^10.16.0",
-    "eslint-config-next": "^16.5.0",
+    "eslint-config-next": "^16.5.1",
     "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3",
     "vitest": "^5.1.2"
