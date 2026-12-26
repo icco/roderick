@@ -18,7 +18,7 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@icco/react-common": "^2026.11214.1",
+    "@icco/react-common": "^2026.11226.1",
     "@opentelemetry/api": "~1.10.0",
     "@vercel/otel": "^2.3.0",
     "daisyui": "^5.8.3",
