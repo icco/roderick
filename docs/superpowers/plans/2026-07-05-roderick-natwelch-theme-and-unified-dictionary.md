@@ -10,7 +10,7 @@
 
 ## Global Constraints
 
-- Package manager: **pnpm** (`pnpm@11.10.0`); Node `>=22`.
+- Package manager: **pnpm** (`pnpm@12.31.0`); Node `>=22`.
 - Dev server + prod server run on **port 8080** (`pnpm dev`, `pnpm start`).
 - All dictionary pages are `export const dynamic = "force-dynamic"` (dict loads from disk at runtime).
 - **No serif fonts.** App font is Roboto (sans). Headings restrained (no giant/bold serif titles) — per Nat's personal-site taste.
