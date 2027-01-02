@@ -1,3 +1,9 @@
+## [1.0.1](https://github.com/icco/roderick/compare/v1.0.0...v1.0.1) (2027-01-02)
+
+### Miscellaneous Chores
+
+* **deps:** bump minimatch from 11.0.23 to 11.0.31 ([#75](https://github.com/icco/roderick/issues/75)) ([56e270b](https://github.com/icco/roderick/commit/56e270b994604f798c44ed542a80e957b3f0eac1))
+
 ## 1.0.0 (2026-12-28)
 
 ### Features
